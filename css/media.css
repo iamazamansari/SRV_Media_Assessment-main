@@ -1,0 +1,560 @@
+@media screen and (min-width: 320px) and (max-width: 576px) {
+ .container {
+  max-width: 100%;
+  padding: 0 20px;
+ }
+
+ /* HEADER */
+ .header-btn-wrapper {
+  display: none;
+ }
+
+
+ .header-logo {
+  top: 0;
+ }
+
+ /* HERO */
+ .hero-section {
+  padding-bottom: 50px;
+ }
+
+ .hero-grid {
+  grid-template-columns: 1fr;
+ }
+
+ .hero-gallery,
+ .hero-form-container {
+  display: none;
+ }
+
+ .event-pill {
+  padding: 10px 20px;
+  border-radius: 50px;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  row-gap: 3rem;
+  width: 80%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 70px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+ }
+
+ .choose-school-wrapper::-webkit-scrollbar {
+  display: none;
+ }
+
+ .card {
+  min-width: 85%;
+  scroll-snap-align: center;
+  display: grid;
+  grid-template-areas: "stack";
+  align-items: end;
+  border-radius: 15px;
+  overflow: hidden;
+ }
+
+ .slider-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 1rem;
+ }
+
+ .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  transition: background 0.3s ease;
+  cursor: pointer;
+ }
+
+ .dot.active {
+  background: var(--color-sixth);
+  width: 25px;
+  border-radius: 10px;
+ }
+
+ /* PRE SCHEDULE APPOINTMENT */
+ .pre-schedule-section {
+  grid-template-areas:
+   "content"
+   "image";
+  grid-template-columns: 1fr;
+ }
+
+ .content {
+  grid-area: content;
+  padding: 4rem 1rem 2rem 1rem;
+ }
+
+ .pre-schedule-wrapper {
+  grid-area: image;
+  display: block;
+ }
+
+ .pre-schedule-image {
+  width: 100%;
+  height: auto;
+ }
+
+ .pre-schedule-image img {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+ }
+
+ .pre-schedule-image::before {
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to bottom, #EAD7FF, transparent);
+  top: 0;
+  left: 0;
+ }
+
+ .pre-schedule-btn {
+  display: block;
+ }
+
+ /* FOOTER */
+ .footer-wrapper {
+  grid-template-columns: 1fr;
+  text-align: left;
+ }
+
+ .card-wrapper {
+  align-items: flex-start;
+ }
+
+ .footer-social-list {
+  justify-content: flex-start;
+ }
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+
+ .container {
+  max-width: 540px;
+ }
+
+ /* HEADER */
+ .header-btn-wrapper {
+  display: none;
+ }
+
+ .header-logo {
+  top: 0;
+ }
+
+ /* HERO */
+ .hero-section {
+  padding-bottom: 50px;
+ }
+
+ .hero-grid {
+  grid-template-columns: 1fr;
+ }
+
+ .hero-gallery,
+ .hero-form-container {
+  display: none;
+ }
+
+ .event-pill {
+  padding: 10px 20px;
+  border-radius: 50px;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 3rem;
+  width: 95%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 60px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+ }
+
+ .choose-school-wrapper::-webkit-scrollbar {
+  display: none;
+ }
+
+ .card {
+  min-width: 85%;
+  scroll-snap-align: center;
+  display: grid;
+  grid-template-areas: "stack";
+  align-items: end;
+  border-radius: 15px;
+  overflow: hidden;
+ }
+
+ .slider-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 1rem;
+ }
+
+ .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  transition: background 0.3s ease;
+  cursor: pointer;
+ }
+
+ .dot.active {
+  background: var(--color-sixth);
+  width: 25px;
+  border-radius: 10px;
+ }
+
+ /* PRE SCHEDULE APPOINTMENT */
+ .pre-schedule-section {
+  grid-template-areas:
+   "content"
+   "image";
+  grid-template-columns: 1fr;
+ }
+
+ .content {
+  grid-area: content;
+  padding: 4rem 1rem 2rem 1rem;
+ }
+
+ .pre-schedule-wrapper {
+  grid-area: image;
+  display: block;
+ }
+
+ .pre-schedule-image {
+  width: 100%;
+  height: auto;
+ }
+
+ .pre-schedule-image img {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+ }
+
+ .pre-schedule-image::before {
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to bottom, #EAD7FF, transparent);
+  top: 0;
+  left: 0;
+ }
+
+ .pre-schedule-btn {
+  display: block;
+ }
+
+
+ /* FOOTER */
+ .footer-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 3rem;
+ }
+
+ .footer-logo-wrapper {
+  grid-column: 1 / -1;
+ }
+}
+
+@media screen and (min-width: 769px) and (max-width: 992px) {
+ .container {
+  max-width: 720px;
+ }
+
+ /* HEADER */
+ .header-btn-wrapper {
+  display: none;
+ }
+
+ .header-logo {
+  top: 0;
+ }
+
+ /* HERO */
+ .hero-section {
+  padding-bottom: 50px;
+ }
+
+ .hero-grid {
+  grid-template-columns: 1fr;
+ }
+
+ .hero-gallery,
+ .hero-form-container {
+  display: none;
+ }
+
+ .event-pill {
+  padding: 10px 20px;
+  border-radius: 50px;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 3rem;
+  width: 95%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 80px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+ }
+
+ .choose-school-wrapper::-webkit-scrollbar {
+  display: none;
+ }
+
+ .card {
+  min-width: 85%;
+  scroll-snap-align: center;
+  display: grid;
+  grid-template-areas: "stack";
+  align-items: end;
+  border-radius: 15px;
+  overflow: hidden;
+ }
+
+ .slider-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 1rem;
+ }
+
+ .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  transition: background 0.3s ease;
+  cursor: pointer;
+ }
+
+ .dot.active {
+  background: var(--color-sixth);
+  width: 25px;
+  border-radius: 10px;
+ }
+
+ /* PRE SCHEDULE APPOINTMENT */
+ .pre-schedule-section {
+  grid-template-areas:
+   "content"
+   "image";
+  grid-template-columns: 1fr;
+ }
+
+ .content {
+  grid-area: content;
+  padding: 4rem 1rem 2rem 1rem;
+ }
+
+ .pre-schedule-wrapper {
+  grid-area: image;
+  display: block;
+ }
+
+ .pre-schedule-image {
+  width: 100%;
+  height: auto;
+ }
+
+ .pre-schedule-image img {
+  mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 20%);
+ }
+
+ .pre-schedule-image::before {
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to bottom, #EAD7FF, transparent);
+  top: 0;
+  left: 0;
+ }
+
+ .pre-schedule-btn {
+  display: block;
+ }
+
+
+ /* FOOTER */
+ .footer-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 3rem;
+ }
+
+ .footer-logo-wrapper {
+  grid-column: 1 / -1;
+ }
+}
+
+@media screen and (min-width: 993px) and (max-width: 1200px) {
+ .container {
+  max-width: 960px;
+ }
+
+ /* HERO */
+ .hero__grid {
+  grid-template-columns: 2fr 1.3fr;
+ }
+
+ .hero-form-container {
+  display: none;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 3rem;
+  width: 80%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 93px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 1rem;
+ }
+
+ /* FOOTER */
+ .footer-wrapper {
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 3rem;
+ }
+
+ .footer-logo-wrapper {
+  grid-column: 1 / -1;
+ }
+}
+
+@media screen and (min-width: 1201px) and (max-width: 1400px) {
+ .container {
+  max-width: 1140px;
+ }
+
+ /* HERO */
+ .hero-grid {
+  grid-template-columns: 2fr 1.3fr;
+ }
+
+ .hero-form-container {
+  display: none;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 85%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 50px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  row-gap: 1rem;
+ }
+
+}
+
+@media screen and (min-width: 1401px) and (max-width: 1919px) {
+ .container {
+  max-width: 1320px;
+ }
+
+ /* HERO */
+ .hero-grid {
+  grid-template-columns: 1fr 1.7fr 1fr;
+ }
+
+ .event-pill {
+  padding: 15px 20px;
+ }
+
+ /* RECOGNITION */
+ .recognition-wrapper {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 85%;
+ }
+
+ .recog-card::before,
+ .recog-card::after {
+  width: 50px;
+ }
+
+ /* CHOOSE SCHOOL */
+ .choose-school-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+ }
+
+}

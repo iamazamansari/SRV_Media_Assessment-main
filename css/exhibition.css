@@ -1,0 +1,138 @@
+.exhibition-section {
+  background: var(--color-sixth);
+  /* clip-path: ellipse(150% 100% at 50% 0%); */
+  clip-path: ellipse(80% 100% at 50% 0%);
+  margin-bottom: 30px;
+}
+
+.exhibition-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: clamp(1.75rem, 1.5rem + 1.25vw, 3rem);
+  font-family: var(--font-museomoderno);
+  font-weight: 600;
+  color: var(--color-light);
+}
+
+/* Slider */
+.exhibition-slider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  overflow: visible;
+  padding: 1rem 0;
+}
+
+.exhibition-track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(320px, 1fr);
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 1.5rem;
+  height: 100%;
+  overflow: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+
+}
+
+.exhibition-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* Slides */
+.exhibition-slide {
+  display: flex;
+  height: 100%;
+  scroll-snap-align: start;
+}
+
+/* Card */
+.exhibition-card {
+  background: var(--color-third);
+  /* color: #1a1a1a; */
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  border: 2px solid transparent;
+  border-radius: 1rem;
+  background:
+    var(--color-third) padding-box,
+    var(--color-eight) border-box;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.exhibition-card img {
+  width: clamp(2.625rem, 2.15rem + 2.375vw, 5rem);
+  height: clamp(2.625rem, 2.15rem + 2.375vw, 5rem);
+  margin-bottom: 1rem;
+}
+
+.exhibition-card-title,
+.exhibition-card-text {
+  background-image: var(--color-sixth);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-family: var(--font-opensans);
+}
+
+.exhibition-card-title {
+  margin-bottom: 0.5rem;
+  font-size: clamp(0.875rem, 0.75rem + 0.625vw, 1.5rem);
+  font-weight: 700;
+
+}
+
+.exhibition-card-text {
+  font-size: clamp(0.875rem, 0.8rem + 0.375vw, 1.25rem);
+  font-weight: 400;
+}
+
+/* Controls */
+
+.exhibition-controllers-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.exhibition-control {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+
+.exhibition-control:focus-visible {
+  outline: 3px solid #ffbf47;
+}
+
+/* ENABLED */
+.exhibition-control.is-enabled {
+  background: #fff;
+  color: var(--color-sixth);
+}
+
+/* DISABLED */
+.exhibition-control.is-disabled {
+  background: var(--color-sixth);
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.9;
+}

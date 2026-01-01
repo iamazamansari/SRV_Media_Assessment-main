@@ -1,0 +1,48 @@
+.recognition-wrapper {
+ width: 80%;
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 1rem;
+ margin: 0 auto;
+}
+
+.recog-card {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ width: 100%;
+ background-image: var(--color-seventh);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+ text-align: center;
+ font-size: clamp(1.5rem, 1.45rem + 0.25vw, 1.75rem);
+ font-family: var(--font-opensans);
+ font-weight: 400;
+}
+
+.recog-card p {
+ flex: 1;
+ min-width: fit-content;
+}
+
+.recog-card::before,
+.recog-card::after {
+ content: "";
+ display: block;
+ flex-shrink: 0;
+ aspect-ratio: 93 / 166;
+ width: 93px;
+ background-repeat: no-repeat;
+ background-size: contain;
+ background-position: center;
+}
+
+.recog-card::before {
+ background-image: var(--laurel-left);
+}
+
+.recog-card::after {
+ background-image: var(--laurel-right);
+}

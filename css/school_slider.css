@@ -1,0 +1,87 @@
+.school-slider {
+   overflow: hidden;
+}
+
+.school-slider-title {
+   text-align: center;
+   margin-bottom: 2rem;
+   font-size: clamp(1.5rem, 1.4rem + 0.5vw, 2rem);
+   font-family: var(--font-archivo);
+   font-weight: 700;
+   background-image: var(--color-sixth);
+   -webkit-background-clip: text;
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+   color: transparent;
+}
+
+.school-slider-viewport {
+   display: flex;
+   flex-direction: column;
+   gap: 1.5rem;
+   overflow: hidden;
+}
+
+/* Track */
+.school-slider-track {
+   display: flex;
+   gap: 2rem;
+   width: 100%;
+   animation: 10s linear infinite;
+}
+
+.school-slider-track-ltr {
+   animation-name: scroll-ltr;
+}
+
+.school-slider-track-rtl {
+   animation-name: scroll-rtl;
+}
+
+/* Pause on hover or focus */
+.school-slider-viewport:hover .school-slider-track,
+.school-slider-viewport:focus-within .school-slider-track {
+   animation-play-state: paused;
+}
+
+/* Items */
+.school-slider-item {
+   flex: 0 0 auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: clamp(15.9375rem, 15.7rem + 1.1875vw, 17.125rem);
+   ;
+   border: 1px solid var(--color-border);
+   padding: 20px 0;
+}
+
+.school-slider-item img {
+   height: clamp(48px, 6vw, 80px);
+   width: auto;
+   display: block;
+}
+
+
+/* ===============================
+   Animations
+================================ */
+@keyframes scroll-ltr {
+   from {
+      transform: translateX(-50%);
+   }
+
+   to {
+      transform: translateX(0);
+   }
+}
+
+@keyframes scroll-rtl {
+   from {
+      transform: translateX(0);
+   }
+
+   to {
+      transform: translateX(-50%);
+   }
+}

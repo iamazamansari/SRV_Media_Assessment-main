@@ -1,0 +1,109 @@
+header {
+ background: var(--color-light);
+ box-shadow: var(--box-shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.header.is-sticky {
+  background: linear-gradient(180deg, #0b0f3a 0%, #2b145f 100%);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Reduce vertical space */
+.header.is-sticky .header-wrapper {
+  padding: 8px 0;
+}
+
+/* Fix logo jump (remove overlap) */
+.header.is-sticky .header-logo {
+  position: static;
+  transform: scale(0.9);
+}
+
+/* Compact CTA button */
+.header.is-sticky .header-btn {
+  font-size: 0.75rem;
+}
+
+.header.is-sticky .btn-icon,
+.header.is-sticky .btn-title {
+  padding: 12px 14px;
+}
+
+.header-wrapper {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 17px 0;
+}
+
+.header-logo-wrapper {
+ position: relative;
+}
+
+.header-logo {
+ position: absolute;
+ top: -25px;
+ border: 2px solid var(--color-light);
+ border-radius: 6px;
+ box-shadow: var(--box-shadow);
+ -webkit-box-shadow: var(--box-shadow);
+ -moz-box-shadow: var(--box-shadow);
+}
+
+.header-btn {
+ display: flex;
+ align-items: center;
+ border: 2px solid var(--color-purple);
+ font-family: var(--font-opensans);
+ font-size: clamp(0.75rem, 0.725rem + 0.125vw, 0.875rem);
+ font-weight: 700;
+ text-transform: uppercase;
+ overflow: hidden;
+ cursor: pointer;
+}
+
+.header-btn .btn-icon {
+ background: var(--color-sixth);
+ color: var(--color-light);
+}
+
+.header-btn .btn-icon .fa-arrow-right-long {
+ transform: rotate(-45deg);
+ transition: transform 600ms ease;
+}
+
+.header-btn .btn-title {
+ position: relative;
+ background: var(--color-light);
+ color: var(--color-sixth);
+ z-index: 1;
+ overflow: hidden;
+ transition: color 600ms ease;
+}
+
+.btn-title::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: var(--color-sixth);
+ transform: scaleX(0);
+ transform-origin: left;
+ transition: transform 600ms ease;
+ z-index: -1;
+}
+
+.header-btn:hover .btn-icon .fa-arrow-right-long {
+ transform: rotate(0deg);
+}
+
+.header-btn:hover .btn-title {
+ color: var(--color-light);
+}
+
+.header-btn:hover .btn-title::before {
+ transform: scaleX(1);
+}

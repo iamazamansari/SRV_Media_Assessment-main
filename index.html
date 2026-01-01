@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://kit.fontawesome.com/62f4c1761f.js" crossorigin="anonymous"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=MuseoModerno:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/hero.css">
+  <link rel="stylesheet" href="./css/recognition.css">
+  <link rel="stylesheet" href="./css/school_slider.css">
+  <link rel="stylesheet" href="./css/choose_school.css">
+  <link rel="stylesheet" href="./css/pre_schedule.css">
+  <link rel="stylesheet" href="./css/exhibition.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/media.css">
+  <title>Premier Schools Exhibition (PSE)</title>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- HEADER START -->
+  <header class="header" aria-label="Site header">
+    <div class="container">
+      <div class="header-wrapper">
+        <div class="header-logo-wrapper">
+          <img src="./assets/logo.png" alt="Premier Schools Exhibition" class="header-logo" />
+        </div>
+        <div class="header-btn-wrapper">
+          <button class="btn header-btn">
+            <span class="btn-icon"><i class="fa-solid fa-arrow-right-long"></i></span><span class="btn-title">Register
+              Now</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- HEADER END -->
+  <main id="main-content">
+    <div class="main-wrapper">
+      <!-- BANNER START -->
+      <section class="hero-section" aria-label="Hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <h1 id="hero-title" class="hero-heading">
+                Discover Gurugram's <br>
+                <span class="hero-heading-highlighted">Top 30+ Schools</span> <br>
+                <span class="hero-heading-subheading">AT ONE PLACE</span>
+              </h1>
+              <div class="event-pill">
+                <div class="event-pill-section">
+                  <h2 class="event-pill-title">Apparel House,</h2>
+                  <p class="event-pill-subtitle">Sec 44, Gurugram</p>
+                </div>
+
+                <div class="event-pill-divider" aria-hidden="true"></div>
+                <div class="event-pill-section">
+                  <h2 class="event-pill-title">2-3 August 2025</h2>
+                  <p class="event-pill-subtitle">Sat-Sun | 10AM - 6PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-gallery" role="region" aria-roledescription="carousel" aria-label="School life gallery">
+              <div class="slider-track" id="sliderTrack">
+                <div class="slider-col slider-col-up">
+                  <div class="slider-col-item"><img src="./assets/hero/hero1.png" alt="Child reading book"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero2.png" alt="Child smiling"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero3.png" alt="Child reading book"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero4.png" alt="Child smiling"></div>
+                </div>
+                <div class="slider-col slider-col-down">
+                  <div class="slider-col-item"><img src="./assets/hero/hero5.png" alt="Child playing soccer"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero6.png" alt="Child at graduation"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero7.png" alt="Child playing soccer"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero8.png" alt="Child at graduation"></div>
+                </div>
+                <div class="slider-col slider-col-up">
+                  <div class="slider-col-item"><img src="./assets/hero/hero9.png" alt="Child playing golf"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero10.png" alt="Child cycling"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero11.png" alt="Child playing golf"></div>
+                  <div class="slider-col-item"><img src="./assets/hero/hero12.png" alt="Child cycling"></div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="hero-form-container">
+              <form class="enquiry-form" action="#" method="POST">
+                <h2 class="enquiry-form-title">Enquire Now</h2>
+                <div class="enquiry-form-group">
+                  <!-- <label for="parent-name" class="sr-only">Parent's Name</label> -->
+                  <input type="text" id="parent-name" name="name" placeholder="Parent's Name" required>
+                </div>
+                <div class="enquiry-form-group">
+                  <!-- <label for="phone" class="sr-only">Phone number</label> -->
+                  <input type="tel" id="phone" name="phone" placeholder="Phone number" required>
+                </div>
+                <div class="enquiry-form-group">
+                  <!-- <label for="grade" class="sr-only">Which grade are you looking for?</label> -->
+                  <textarea name="grade" id="grade" placeholder="Which grade are you looking for?"></textarea>
+                </div>
+                <div class="form__btn header-btn-wrapper">
+                  <button class="btn header-btn">
+                    <span class="btn-icon"><i class="fa-solid fa-arrow-right-long"></i></span><span
+                      class="btn-title">Submit</span>
+                  </button>
+                </div>
+              </form>
+            </aside>
+          </div>
+        </div>
+      </section>
+      <!-- BANNER END -->
+
+      <!-- RECOGNITION START -->
+      <section class="recognition-section" id="recognition" aria-label="Recognition">
+        <div class="container">
+          <div class="recognition-wrapper">
+            <div class="recog-card">
+              <p>Trusted by<br>
+                <b>1 Million+</b><br>
+                Parents
+              </p>
+            </div>
+            <div class="recog-card">
+              <p><b>22+<br>
+                  Years</b><br>
+                of Legacy</p>
+            </div>
+            <div class="recog-card">
+              <p><b>500+</b><br>
+                Participating<br>
+                Schools
+              </p>
+            </div>
+            <div class="recog-card">
+              <p><b>17 Cities</b><br>
+                Across the<br>
+                Globe</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- RECOGNITION END -->
+
+      <!-- PARTICIPATING SCHOOLS START -->
+      <section class="schools-slider" aria-label="Participating Schools" role="region">
+        <h2 class="school-slider-title">Participating Schools</h2>
+
+        <div class="school-slider-viewport" role="slider" aria-live="off" aria-roledescription="logo carousel">
+          <!-- Row 1: Left → Right -->
+          <ul class="school-slider-track school-slider-track-ltr">
+            <li class="school-slider-item"><img src="./assets/schools/school1.png" alt="Mayo College" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school2.png"
+                alt="Shrewsbury International School" />
+            </li>
+            <li class="school-slider-item"><img src="./assets/schools/school3.png" alt="King's College India" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school4.png" alt="Doon School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school5.png" alt="The Sanskaar Valley School" />
+            </li>
+            <li class="school-slider-item"><img src="./assets/schools/school6.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school7.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school8.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school9.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school10.png" alt="Welham Boys School" /></li>
+          </ul>
+
+          <!-- Row 2: Right → Left -->
+          <ul class="school-slider-track school-slider-track-rtl">
+            <li class="school-slider-item"><img src="./assets/schools/school1.png" alt="Mayo College" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school2.png"
+                alt="Shrewsbury International School" />
+            </li>
+            <li class="school-slider-item"><img src="./assets/schools/school3.png" alt="King's College India" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school4.png" alt="Doon School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school5.png" alt="The Sanskaar Valley School" />
+            </li>
+            <li class="school-slider-item"><img src="./assets/schools/school6.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school7.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school8.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school9.png" alt="Welham Boys School" /></li>
+            <li class="school-slider-item"><img src="./assets/schools/school10.png" alt="Welham Boys School" /></li>
+          </ul>
+        </div>
+      </section>
+      <!-- PARTICIPATING SCHOOLS END -->
+
+      <!-- CHOOSE SCHOOLS START -->
+      <section class="choose-school-section" id="choose-school" aria-label="Choose school">
+        <div class="container">
+          <h2 class="choose-school-title">Choose the School That Fits You Best</h2>
+          <div class="choose-school-wrapper" id="schoolSlider">
+            <div class="card">
+              <div class="card_image">
+                <img src="./assets/fits/fit1.png" alt="Pre-Schools & Early Learning Centres">
+              </div>
+              <div class="card_body">
+                <p>Pre-Schools & Early Learning Centres</p>
+                <span>Nurturing foundational skills for toddlers and pre-primary children.</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card_image">
+                <img src="./assets/fits/fit2.png" alt="K–12 CBSE Day Schools">
+              </div>
+              <div class="card_body">
+                <p>K–12 CBSE Day Schools</p>
+                <span>Reputed schools offering complete schooling from Kindergarten to Grade 12.</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card_image">
+                <img src="./assets/fits/fit3.png" alt="Heritage to New-Age Schools">
+              </div>
+              <div class="card_body">
+                <p>Heritage to New-Age Schools</p>
+                <span>Time-tested schools to innovative pedagogy, tech enabled, future-ready schools</span>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card_image">
+                <img src="./assets/fits/fit4.png" alt="International Curriculum Schools">
+              </div>
+              <div class="card_body">
+                <p>International Curriculum Schools</p>
+                <span>Offering IB, Cambridge, Finnish and other global curricula with a global learning
+                  environment.</span>
+              </div>
+            </div>
+          </div>
+          <div class="slider-pagination" id="sliderPagination"></div>
+        </div>
+      </section>
+      <!-- CHOOSE SCHOOLS END -->
+
+      <!-- SCHEDULE APPOINTMENTS START -->
+      <section class="pre-schedule-section" id="pre_schedule">
+        <div class="pre-schedule-wrapper">
+          <div class="pre-schedule-content">
+          </div>
+          <div class="pre-schedule-image">
+            <img src="./assets/appointments.png" alt="Pre-schedule Your School Appointments">
+          </div>
+        </div>
+        <div class="content">
+          <div class="container">
+            <p class="pre-schedule-subtext">Exciting Opportunities for Parents!</p>
+            <h2 class="pre-schedule-title">Pre-schedule Your<br>
+              School Appointments</h2>
+            <p class="pre-schedule-subtext">To Avoid Rush</p>
+            <div class="pre-schedule-btn header-btn-wrapper">
+              <button class="btn header-btn">
+                <span class="btn-icon"><i class="fa-solid fa-arrow-right-long"></i></span><span
+                  class="btn-title">PRE-SCHEDULE
+                  NOW</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SCHEDULE APPOINTMENTS END -->
+
+
+      <!-- EXHIBITION START -->
+      <section class="exhibition-section" id="exhibition" aria-label="Exhibition">
+        <div class="container">
+          <h2 class="exhibition-title">
+            What Makes This Exhibition a Must-Visit
+          </h2>
+          <div class="exhibition-slider" role="region" aria-roledescription="carousel"
+            aria-label="Exhibition highlights">
+            <ul class="exhibition-track" role="list">
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 1 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-1.svg" alt="Interact with School Heads">
+                  <h3 class="exhibition-card-title">Interact with School Heads</h3>
+                  <p class="exhibition-card-text">
+                    Get answers directly from academic leaders and experts
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 2 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-2.svg" alt="Compare Curriculum & Pedagogy">
+                  <h3 class="exhibition-card-title">Compare Curriculum & Pedagogy</h3>
+                  <p class="exhibition-card-text">
+                    Understand differences between CBSE, ICSE, IB, Cambridge and more
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 3 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-3.svg" alt="Exclusive Fee Structures">
+                  <h3 class="exhibition-card-title">Exclusive Fee Structures</h3>
+                  <p class="exhibition-card-text">
+                    Access transparent pricing and limited-time offers
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 4 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-4.svg" alt="Explore School Offerings">
+                  <h3 class="exhibition-card-title">Explore School Offerings</h3>
+                  <p class="exhibition-card-text">
+                    Preview infrastructure, co-curricular programs and culture
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 5 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-5.svg" alt="On-the-Spot Admissions & Counselling">
+                  <h3 class="exhibition-card-title">On-the-Spot Admissions & Counselling</h3>
+                  <p class="exhibition-card-text">
+                    Save time with instant applications and expert guidance
+                  </p>
+                </article>
+              </li>
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 6 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-1.svg" alt="Interact with School Heads">
+                  <h3 class="exhibition-card-title">Interact with School Heads</h3>
+                  <p class="exhibition-card-text">
+                    Get answers directly from academic leaders and experts
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 7 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-2.svg" alt="Compare Curriculum & Pedagogy">
+                  <h3 class="exhibition-card-title">Compare Curriculum & Pedagogy</h3>
+                  <p class="exhibition-card-text">
+                    Understand differences between CBSE, ICSE, IB, Cambridge and more
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 8 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-3.svg" alt="Exclusive Fee Structures">
+                  <h3 class="exhibition-card-title">Exclusive Fee Structures</h3>
+                  <p class="exhibition-card-text">
+                    Access transparent pricing and limited-time offers
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 9 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-4.svg" alt="Explore School Offerings">
+                  <h3 class="exhibition-card-title">Explore School Offerings</h3>
+                  <p class="exhibition-card-text">
+                    Preview infrastructure, co-curricular programs and culture
+                  </p>
+                </article>
+              </li>
+
+              <li class="exhibition-slide" role="group" aria-roledescription="slide" aria-label="Slide 10 of 10">
+                <article class="exhibition-card">
+                  <img src="./assets/icons/must-visit-5.svg" alt="On-the-Spot Admissions & Counselling">
+                  <h3 class="exhibition-card-title">On-the-Spot Admissions & Counselling</h3>
+                  <p class="exhibition-card-text">
+                    Save time with instant applications and expert guidance
+                  </p>
+                </article>
+              </li>
+            </ul>
+          </div>
+          <div class="exhibition-controllers-wrapper">
+            <button class="exhibition-control exhibition-control-prev" aria-label="Previous slide">
+              <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+            <button class="exhibition-control exhibition-control-next" aria-label="Next slide">
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- EXHIBITION END -->
+    </div>
+  </main>
+  <!-- FOOTER START -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-wrapper">
+          <!-- BRAND START -->
+          <div class="footer-logo-wrapper">
+            <img src="./assets/logo 2.png" alt="Premier Schools Exhibition" class="footer-logo" />
+          </div>
+          <!-- BRAND END -->
+
+          <!-- OFFICES START -->
+          <!-- <div class="footer__offices"> -->
+          <article class="footer-office">
+            <div class="card-wrapper">
+              <div class="card-right">
+                <img src="./assets/icons/loc-icon.svg" alt="Corporate Office">
+              </div>
+
+              <div class="card-left">
+                <h2 class="footer__heading">Corporate Office:</h2>
+                <address class="footer__address">
+                  <a href="https://maps.app.goo.gl/wLU4JjNLvzhA3CyT6">
+                    Suite B-5, Ballygunge Park Tower,<br>
+                    67B Ballygunge Circular Road,<br> Kolkata - 700019
+                  </a>
+                </address>
+              </div>
+            </div>
+          </article>
+
+          <article class="footer-office">
+            <div class="card-wrapper">
+              <div class="card-right">
+                <img src="./assets/icons/loc-icon.svg" alt="Ahmedabad Office">
+              </div>
+
+              <div class="card-left">
+                <h2 class="footer-heading">Ahmedabad Office:</h2>
+                <address class="footer-address">
+                  <a href="https://maps.app.goo.gl/dsinMqwRA4hjbkjw6">
+                    12/AA, Swastik Chambers, Near CU <br> Shah College, Ashram Road,<br> Ahmedabad - 380009
+                  </a>
+                </address>
+              </div>
+            </div>
+          </article>
+          <!-- </div> -->
+          <!-- OFFICES END -->
+
+          <!-- CONTACT START -->
+          <div class="footer-contact">
+            <div class="card-wrapper">
+              <div class="card-right">
+                <img src="./assets/icons/call-icon.svg" alt="Ahmedabad Office">
+              </div>
+
+              <div class="card-left">
+                <h2 class="footer-heading">Call us on</h2>
+                <p class="footer-mobile">
+                  <a href="tel:+919674805912" class="footer-link">
+                    9674805912
+                  </a>
+                </p>
+                <p class="footer-mobile">
+                  <a href="tel:+919674585012" class="footer-link">
+                    9674585012
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- CONTACT END -->
+
+          <!-- SOCIAL START -->
+          <nav class="footer-social" aria-label="Footer Social media">
+            <h2 class="footer-heading">Follow us on</h2>
+            <ul class="footer-social-list">
+              <li>
+                <a href="https://www.instagram.com/" aria-label="Instagram" class="footer-social-link">
+                  <img src="./assets/icons/insta-icon.svg" alt="Instagram" class="card-right" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.facebook.com/" aria-label="Facebook" class="footer-social-link">
+                  <img src="./assets/icons/fb-icon.svg" alt="Facebook" class="card-right" />
+                </a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/" aria-label="Youtube" class="footer-social-link">
+                  <img src="./assets/icons/yt-icon.svg" alt="Youtube" class="card-right" />
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <!-- SOCIAL END -->
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <!-- Copyright -->
+      <div class="container">
+        <p>
+          Copyright © 2025 | All rights reserved. Premier Schools Exhibition
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FOOTER END -->
+  <script type="module" src="./index.js"></script>
+</body>
+
+</html>

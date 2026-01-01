@@ -1,0 +1,77 @@
+.pre-schedule-section {
+ padding: 0;
+ background: var(--color-fifth), var(--color-forth);
+ overflow: hidden;
+ display: grid;
+ grid-template-areas: "pre_schedule";
+ align-items: center;
+}
+
+.content {
+ grid-area: pre_schedule;
+ z-index: 9;
+}
+
+.pre-schedule-wrapper {
+ display: flex;
+ grid-area: pre_schedule;
+}
+
+.pre-schedule-content {
+ flex: 1;
+ z-index: 2;
+}
+
+.pre-schedule-subtext {
+ font-family: var(--font-museomoderno);
+ font-weight: 400;
+ font-style: Italic;
+ font-size: clamp(1rem, 0.8rem + 1vw, 2rem);
+ background-image: var(--color-secondary);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+}
+
+.pre-schedule-title {
+ font-family: var(--font-museomoderno);
+ font-weight: 400;
+ font-size: clamp(1.75rem, 1.3rem + 2.25vw, 4rem);
+ line-height: 1.2;
+ background-image: var(--color-sixth);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+}
+
+.pre-schedule-btn {
+ margin-top: 2rem;
+}
+
+.pre-schedule-image {
+ flex: 1;
+ height: 100%;
+ position: relative;
+ line-height: 0;
+}
+
+.pre-schedule-image img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ mask-image: linear-gradient(to right, transparent 0%, black 20%);
+ -webkit-mask-image: linear-gradient(to right, transparent 0%, black 20%);
+}
+
+.pre-schedule-image::before {
+ content: "";
+ position: absolute;
+ top: 0;
+ left: 0;
+ width: 30%;
+ height: 100%;
+ background: linear-gradient(to right, #EAD7FF, transparent);
+ z-index: 1;
+}

@@ -1,0 +1,72 @@
+.footer-top {
+ background: var(--color-sixth);
+}
+
+.footer-wrapper {
+ padding: 58px 0;
+ display: grid;
+ /* grid-template-columns: 1.5fr 3fr 3fr 2fr 2fr; */
+ grid-template-columns: minmax(200px, 1.5fr) repeat(2, 3fr) repeat(2, 2fr);
+ gap: 2rem;
+ color: var(--color-light);
+}
+
+.footer-logo {
+ border: 2px solid var(--color-light);
+ border-radius: 6px;
+ box-shadow: var(--box-shadow);
+ -webkit-box-shadow: var(--box-shadow);
+ -moz-box-shadow: var(--box-shadow);
+}
+
+.footer-wrapper a {
+ color: var(--color-light);
+}
+
+.card-wrapper {
+ display: flex;
+ align-items: flex-start;
+ justify-content: flex-start;
+ gap: 14px;
+}
+
+.card-right {
+ border: 2px solid var(--color-eight);
+ border-radius: 10px;
+ padding: 10px;
+ background: var(--color-third);
+}
+
+.footer-heading {
+ font-family: var(--font-museomoderno);
+ font-weight: 600;
+ font-size: clamp(1rem, 0.95rem + 0.25vw, 1.25rem);
+}
+
+.footer-address,
+.footer__mobile {
+ font-family: var(--font-opensans);
+ font-weight: 400;
+ font-size: clamp(0.875rem, 0.825rem + 0.25vw, 1.125rem);
+}
+
+.footer-social-list {
+ display: flex;
+ gap: 20px;
+ margin-top: 15px;
+}
+
+.footer-bottom {
+ background: var(--color-light);
+ box-shadow: var(--box-shadow);
+ /* background-image: var(--color-sixth);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent; */
+ text-align: center;
+ padding: 17.5px 0;
+ font-family: var(--font-museomoderno);
+ font-weight: 400;
+ font-size: clamp(0.75rem, 0.7rem + 0.25vw, 1rem);
+}

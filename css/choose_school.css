@@ -1,0 +1,73 @@
+.choose-school-title {
+ font-family: var(--font-museomoderno);
+ font-weight: 600;
+ font-size: clamp(1.75rem, 1.5rem + 1.25vw, 3rem);
+ text-align: center;
+ background-image: var(--color-sixth);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+ margin-bottom: 2rem;
+}
+
+.choose-school-wrapper {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 1rem;
+}
+
+.card {
+ display: grid;
+ grid-template-areas: "stack";
+ align-items: end;
+ border-radius: 15px;
+ overflow: hidden;
+}
+
+
+.card_image {
+ grid-area: stack;
+ border-radius: 15px;
+ max-height: 405px;
+ position: relative;
+}
+
+.card_image::before {
+ content: "";
+ position: absolute;
+ left: 0;
+ top: 0;
+ width: 100%;
+ height: 100%;
+ background: var(--overlay);
+ z-index: 1;
+ pointer-events: none;
+ border-radius: 15px;
+}
+
+.card_image img {
+ width: 100%;
+ height: auto;
+ display: block;
+ border-radius: 15px;
+}
+
+.card_body {
+ grid-area: stack;
+ padding: 25px;
+ color: var(--color-light);
+ z-index: 9;
+}
+
+.card_body p {
+ font-family: var(--font-museomoderno);
+ font-weight: 600;
+ font-size: clamp(1.125rem, 1.1rem + 0.125vw, 1.25rem);
+}
+
+.card_body span {
+ font-family: var(--font-opensans);
+ font-weight: 400;
+ font-size: clamp(1rem, 0.975rem + 0.125vw, 1.125rem);
+}

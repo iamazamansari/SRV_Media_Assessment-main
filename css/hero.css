@@ -1,0 +1,228 @@
+    .skip-link {
+  position: absolute;
+  top: -40px;
+  left: 16px;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+}
+.skip-link:focus {
+  top: 16px;
+}
+.hero-section {
+ padding: 0;
+ background: var(--color-ninth);
+}
+
+.hero-grid {
+ display: grid;
+ grid-template-columns: 1.4fr 1.5fr 1fr;
+ gap: 2rem;
+ align-items: start;
+}
+
+.hero-content,
+.hero-form-container {
+ padding-top: 150px;
+}
+
+.hero-heading {
+ font-family: var(--font-museomoderno);
+ font-weight: 600;
+ line-height: 1.2;
+ font-size: clamp(2.375rem, 2.25rem + 0.625vw, 3rem);
+ background-image: var(--color-primary);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+}
+
+.hero-heading-highlighted {
+ font-weight: 800;
+}
+
+.hero-heading-subheading {
+ font-size: clamp(1.25rem, 1.125rem + 0.625vw, 1.875rem);
+}
+
+.event-pill {
+ display: inline-flex;
+ align-items: center;
+ background: var(--color-primary);
+ padding: 18px 50px;
+ border-radius: 100px;
+ margin-top: 2rem;
+ box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.event-pill-section {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ background-image: var(--color-sixth);
+ -webkit-background-clip: text;
+ background-clip: text;
+ -webkit-text-fill-color: transparent;
+ color: transparent;
+ font-family: var(--font-opensans);
+ line-height: 1.1;
+}
+
+.event-pill-title {
+ font-weight: 700;
+ font-size: clamp(0.875rem, 0.725rem + 0.75vw, 1.625rem);
+}
+
+.event-pill-subtitle {
+ font-size: clamp(0.75rem, 0.675rem + 0.375vw, 1.125rem);
+ font-weight: 500;
+ margin-top: 0.5rem;
+}
+
+.event-pill-divider {
+ width: 1px;
+ height: 45px;
+ background-color: var(--color-purple);
+ margin: 0 25px;
+ opacity: 0.4;
+}
+
+
+/* Slider Gallery (Dual-Axis) */
+.hero-gallery {
+ height: 720px;
+ overflow: hidden;
+ position: relative;
+}
+.slider-track {
+ display: flex;
+ gap: 15px;
+ height: 100%;
+}
+
+.slider-col {
+ display: flex;
+ flex-direction: column;
+ gap: 15px;
+ flex: 1;
+ transition: transform 0.1s linear;
+}
+
+/* .slider-col__item {
+ width: clamp(8.625rem, 7.85rem + 3.875vw, 12.5rem);
+ height: clamp(13.8125rem, 11.075rem + 13.6875vw, 27.5rem);
+} */
+
+.slider-col-item {
+ width: clamp(8.625rem, 7.85rem + 3.875vw, 12.5rem);
+ aspect-ratio: 93 / 166;
+}
+
+.slider-col-item img {
+ width: 100%;
+ height: clamp(13.8125rem, 11.075rem + 13.6875vw, 27.5rem);
+ object-fit: cover;
+ border-radius: 50px;
+}
+
+/* Vertical Animation Classes */
+.slider-col-up {
+ animation: scrollUp 20s linear infinite;
+}
+
+.slider-col-down {
+ animation: scrollDown 20s linear infinite;
+}
+
+@keyframes scrollUp {
+ 0% {
+  transform: translateY(0);
+ }
+
+ 100% {
+  transform: translateY(-50%);
+ }
+}
+
+@keyframes scrollDown {
+ 0% {
+  transform: translateY(-50%);
+ }
+
+ 100% {
+  transform: translateY(0);
+ }
+}
+
+/* Form Styling */
+.enquiry-form {
+ background: var(--color-tenth);
+ color: var(--color-light);
+ padding: 2rem;
+ border-radius: 15px;
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+}
+
+.enquiry-form-title {
+ margin-bottom: 1.5rem;
+ font-size: clamp(1.75rem, 1.7rem + 0.25vw, 2rem);
+ font-family: var(--font-archivo);
+ font-weight: 700;
+
+}
+
+.enquiry-form-group input,
+.enquiry-form-group textarea {
+ width: 100%;
+ padding: 12px;
+ margin-bottom: 1rem;
+ border: none;
+ border-radius: 5px;
+ color: var(--color-light);
+ background: var(--color-violet);
+ font-family: var(--font-opensans);
+ font-weight: 400;
+ font-size: clamp(0.875rem, 0.825rem + 0.25vw, 1.125rem);
+}
+
+.enquiry-form-group input::placeholder,
+.enquiry-form-group textarea::placeholder {
+ color: var(--color-light);
+ font-family: var(--font-opensans);
+ font-weight: 400;
+ font-size: clamp(0.875rem, 0.825rem + 0.25vw, 1.125rem);
+}
+
+.form-btn .header-btn {
+ border: 2px solid var(--color-light);
+}
+
+.form-btn .header-btn .btn-icon {
+ color: var(--color-sixth);
+ background: var(--color-light);
+}
+
+.form-btn .header-btn .btn-title {
+ color: var(--color-light);
+ background: var(--color-sixth);
+ padding: 21.5px 49px;
+}
+
+.form-btn .btn-title::before {
+ content: "";
+ position: absolute;
+ inset: 0;
+ background: var(--color-light);
+ transform: scaleX(0);
+ transform-origin: left;
+ transition: transform 600ms ease;
+ z-index: -1;
+}
+
+
+.form-btn .header-btn:hover .btn-title {
+ color: var(--color-sixth);
+}
